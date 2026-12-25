@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rgcone"
+version = "0.1.0"
+description = "Regional gradient projection in physics-informed generative models"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.6", "einops>=0.7"]
+
+[project.optional-dependencies]
+paper = ["pandas>=2", "matplotlib>=3.7", "Pillow>=10"]
+
+[tool.setuptools]
+packages = ["rgcone"]
