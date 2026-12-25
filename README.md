@@ -218,4 +218,6 @@ python -m unittest discover -s tests -v
 
 The saved [numerical records](results/README.md) reproduce Tables 1–4, the diffusion comparison and selected diagnostics without weights or acoustic solvers. The [training guide](docs/methods.md) includes a synthetic CPU example, the prepared data format and [figure commands](docs/methods.md#repository-figures). Repeating acoustic training requires the original city volumes. Tracing solvers and trained weights are external to this package.
 
-The 3D network adapts the PBFM Darcy implementation. See [attribution and license](docs/methods.md#attribution).
+## Acknowledgments
+
+We thank the teams behind [Flow Matching](https://github.com/facebookresearch/flow_matching) and [DDPM](https://github.com/hojonathanho/diffusion) for sharing their reference implementations of flow matching and variance-preserving diffusion.
